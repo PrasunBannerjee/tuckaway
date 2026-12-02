@@ -4,7 +4,7 @@
 #
 # Every top-level entry listed in .distignore is excluded, so the
 # archive carries only runtime files. The archive's top-level folder is
-# always "tuckaway", which is what WordPress uses as the install
+# always "tuckaway-simple-readmore-content-reveal", which is what WordPress uses as the install
 # directory name.
 #
 # Requires rsync and zip. On Windows, use bin/build-zip.ps1 instead.
@@ -13,7 +13,7 @@
 
 set -euo pipefail
 
-SLUG="tuckaway"
+SLUG="tuckaway-simple-readmore-content-reveal"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BUILD_DIR="${ROOT_DIR}/build"
 STAGE_DIR="${BUILD_DIR}/${SLUG}"

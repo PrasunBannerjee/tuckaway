@@ -266,10 +266,10 @@ final class Tuckaway_Assets {
 		$less = TUCKAWAY_LABEL_LESS;
 
 		if ( 'Read More' === $more ) {
-			$more = __( 'Read More', 'tuckaway' );
+			$more = __( 'Read More', 'tuckaway-simple-readmore-content-reveal' );
 		}
 		if ( 'Read Less' === $less ) {
-			$less = __( 'Read Less', 'tuckaway' );
+			$less = __( 'Read Less', 'tuckaway-simple-readmore-content-reveal' );
 		}
 
 		$labels = array(

@@ -6,7 +6,7 @@
 	Windows-native equivalent of bin/build-zip.sh, for use without WSL,
 	rsync, or zip. Every top-level entry listed in .distignore is
 	excluded, so the archive carries only runtime files. The archive's
-	top-level folder is always "tuckaway", which is what
+	top-level folder is always "tuckaway-simple-readmore-content-reveal", which is what
 	WordPress uses as the install directory name.
 
 .EXAMPLE
@@ -15,7 +15,7 @@
 
 $ErrorActionPreference = 'Stop'
 
-$Slug     = 'tuckaway'
+$Slug     = 'tuckaway-simple-readmore-content-reveal'
 $RootDir  = Split-Path -Parent $PSScriptRoot
 $BuildDir = Join-Path $RootDir 'build'
 $StageDir = Join-Path $BuildDir $Slug
@@ -74,7 +74,7 @@ foreach ($forbidden in @('.git', 'node_modules', 'vendor')) {
 $ZipPath = Join-Path $BuildDir "$Slug-$Version.zip"
 
 # Not Compress-Archive: in Windows PowerShell 5.1 it writes entry names
-# with backslashes ("tuckaway\assets\..."). The zip format
+# with backslashes ("tuckaway-simple-readmore-content-reveal\assets\..."). The zip format
 # requires forward slashes, and unzip tools on Linux, which is where
 # WordPress.org and most hosts run, treat a backslash as part of the
 # file name, so the plugin could unpack as a few oddly named files

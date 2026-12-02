@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Tuckaway
+ * Plugin Name:       Tuckaway - Simple Readmore Content Reveal
  * Plugin URI:        https://github.com/PrasunBannerjee/tuckaway
  * Description:       Adds a [readmore] shortcode that splits content into a visible part and a collapsible Read More / Read Less part.
  * Version:           1.0.0
@@ -10,7 +10,7 @@
  * Author URI:        https://prasun.in
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       tuckaway
+ * Text Domain:       tuckaway-simple-readmore-content-reveal
  * Domain Path:       /languages
  *
  * @package Tuckaway

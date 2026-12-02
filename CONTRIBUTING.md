@@ -14,8 +14,9 @@ composer install
 ```
 
 Symlink or copy the folder into a local WordPress install's
-`wp-content/plugins/` directory. The folder name must stay
-`tuckaway`.
+`wp-content/plugins/` directory under the name
+`tuckaway-simple-readmore-content-reveal`. The folder name must match
+the plugin slug, because the main file and the text domain do.
 
 ## Before opening a pull request
 
@@ -45,7 +46,7 @@ if you are touching plugin headers, escaping, or enqueues.
   font are deliberately left unset so the toggles inherit the site's own
   link styling. Setting them here starts fights with themes.
 - **Keep the version in three places in sync**: the `Version:` header in
-  `tuckaway.php`, `Stable tag:` in `readme.txt`, and the
+  `tuckaway-simple-readmore-content-reveal.php`, `Stable tag:` in `readme.txt`, and the
   changelog entries. The build script enforces the first two.
 
 ## Tests

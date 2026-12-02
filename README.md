@@ -26,7 +26,7 @@ This plugin never relocates an element out of its original parent. Each element 
 
 ```
 tuckaway/
-├── tuckaway.php          Plugin header, constants, bootstrap
+├── tuckaway-simple-readmore-content-reveal.php  Plugin header, constants, bootstrap
 ├── readme.txt                    WordPress.org listing (the real docs)
 ├── LICENSE                       GPL-2.0
 ├── includes/
@@ -36,7 +36,7 @@ tuckaway/
 ├── assets/
 │   ├── css/tuckaway.css  Layout and collapse animation
 │   └── js/tuckaway.js    All DOM behaviour
-├── languages/tuckaway.pot
+├── languages/tuckaway-simple-readmore-content-reveal.pot
 ├── docs/usage-manual.html        Standalone illustrated manual
 ├── tests/manual/                 Browser DOM test harness
 ├── bin/                          Build + test-server scripts
@@ -99,7 +99,7 @@ CI runs PHP syntax linting on 7.2 and 8.4, PHPCS, and the official [Plugin Check
 
 ### Releasing
 
-1. Bump the version in **both** `tuckaway.php` (`Version:`) and `readme.txt` (`Stable tag:`). The build script refuses to run if they disagree, because WordPress.org serves whatever `Stable tag` points at.
+1. Bump the version in **both** `tuckaway-simple-readmore-content-reveal.php` (`Version:`) and `readme.txt` (`Stable tag:`). The build script refuses to run if they disagree, because WordPress.org serves whatever `Stable tag` points at.
 2. Add a `== Changelog ==` entry and an `== Upgrade Notice ==` entry in `readme.txt`.
 3. Run `composer run build` and test the resulting zip on a clean install.
 4. Tag the release, then commit to the WordPress.org SVN `trunk/` and copy to `tags/<version>/`.

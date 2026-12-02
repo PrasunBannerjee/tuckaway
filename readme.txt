@@ -1,4 +1,4 @@
-=== Tuckaway ===
+=== Tuckaway - Simple Readmore Content Reveal ===
 Contributors: prasunbannerjee
 Tags: read more, read less, expand, collapse, shortcode
 Requires at least: 5.8
@@ -67,7 +67,7 @@ Development happens in the open at [github.com/PrasunBannerjee/tuckaway](https:/
 
 That's it. There's no step 4 — no settings page opens, because none exists.
 
-To install manually instead, upload the `tuckaway` folder to `/wp-content/plugins/`, then activate it from the **Plugins** screen.
+To install manually instead, upload the `tuckaway-simple-readmore-content-reveal` folder to `/wp-content/plugins/`, then activate it from the **Plugins** screen.
 
 == Frequently Asked Questions ==
 
