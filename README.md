@@ -1,5 +1,15 @@
 # Tuckaway
 
+[![Tuckaway: Read more/Read less with one shortcode](.wordpress-org/assets/banner-1544x500.png)](https://wordpress.org/plugins/tuckaway-simple-readmore-content-reveal/)
+
+[![WordPress.org plugin version](https://img.shields.io/wordpress/plugin/v/tuckaway-simple-readmore-content-reveal?label=WordPress.org&logo=wordpress)](https://wordpress.org/plugins/tuckaway-simple-readmore-content-reveal/)
+[![Tested up to](https://img.shields.io/wordpress/plugin/tested/tuckaway-simple-readmore-content-reveal?label=tested%20up%20to)](https://wordpress.org/plugins/tuckaway-simple-readmore-content-reveal/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPLv2%2B-blue)](LICENSE)
+
+> [!TIP]
+> **Tuckaway is live on the WordPress.org Plugin Directory.**
+> Get it at **[wordpress.org/plugins/tuckaway-simple-readmore-content-reveal](https://wordpress.org/plugins/tuckaway-simple-readmore-content-reveal/)**, or straight from your WordPress dashboard: **Plugins → Add New Plugin**, search for **Tuckaway**, then **Install Now**.
+
 A WordPress plugin that splits any content into a visible part and a collapsible "Read More / Read Less" part, using a single shortcode. No settings screen, no database writes, no dependencies, no external requests — that's a description of the mechanism, not a marketing line. There is genuinely nothing else to configure.
 
 Built for the site owner who wants it to just work: install, activate, type a shortcode. No configuration headache, because there's no configuration.
