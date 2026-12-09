@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Draws the stacked-T Tuckaway mark into the WordPress.org icon and banner PNGs.
+"""Draws the stacked-T Tuckaway mark into the WordPress.org icon PNGs.
 
 Development only; never ships in the plugin zip. Needs Pillow:
 
     python3 -m pip install pillow
     python3 bin/draw-brand-assets.py .wordpress-org/assets
 
-Overwrites icon-256x256.png, icon-128x128.png, banner-772x250.png and
-banner-1544x500.png in the given folder. The geometry and colours are
+Overwrites icon-256x256.png and icon-128x128.png in the given folder.
+The banners carry type, so they are drawn from bin/banner.html by
+bin/render-banner.sh instead. The geometry and colours are
 the ones described in .wordpress-org/design.md.
 """
 import sys
@@ -46,10 +47,3 @@ icon = dict(bars=t_bars(76, 180, 0.27, icon_rows, 3), strike=(60, 196, 139, 5), 
             bg=(255, 255, 255, 0), fg=INK + (255,), dim=INK + (116,))
 render(f'{out}/icon-256x256.png', (256, 256), 1, **icon)
 render(f'{out}/icon-128x128.png', (128, 128), 0.5, **icon)
-# Banner: ink ground, paper bars, the fold line running in from the left
-# edge as before. Designed on the 772 grid, rendered again at 2x.
-banner_rows = [47, 79, 110, 151, 183]
-banner = dict(bars=t_bars(562, 684, 0.27, banner_rows, 3), strike=(48, 703, 137, 6), bar_h=20,
-              bg=INK + (255,), fg=PAPER + (255,), dim=(125, 124, 124, 255))
-render(f'{out}/banner-772x250.png', (772, 250), 1, **banner)
-render(f'{out}/banner-1544x500.png', (1544, 500), 2, **banner)

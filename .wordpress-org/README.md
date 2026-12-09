@@ -17,20 +17,29 @@ plugin is submitted.
 | --- | --- | --- |
 | `assets/icon-256x256.png` | 256 × 256 | Drawn by `bin/draw-brand-assets.py`: the stacked-T mark, ink on a transparent ground. |
 | `assets/icon-128x128.png` | 128 × 128 | Same drawing, rendered at half size. |
-| `assets/banner-772x250.png` | 772 × 250 | Drawn by the same script: paper mark on ink, with the Flare strike running in from the left edge. |
-| `assets/banner-1544x500.png` | 1544 × 500 | Same drawing, rendered at 2x. |
+| `assets/banner-772x250.png` | 772 × 250 | Rendered from `bin/banner.html` by `bin/render-banner.sh`: the TUCKAWAY wordmark and paper mark on ink, the Flare strike running under the name, the tagline tucked below it. |
+| `assets/banner-1544x500.png` | 1544 × 500 | Same source, rendered at 2x. |
 
-To change the mark, edit the script and run it again rather than
-editing the PNGs by hand, so all four stay in step:
+To change the icons or banners, edit their source and render again rather
+than editing the PNGs by hand, so the sizes stay in step:
 
 ```bash
+# Icons (needs Pillow)
 python3 -m pip install pillow
 python3 bin/draw-brand-assets.py .wordpress-org/assets
+
+# Banners (needs Google Chrome and an internet connection for the fonts)
+bash bin/render-banner.sh
 ```
 
-**No type in the artwork.** The banners carry no text, because the
-directory renders the plugin name and author over the calm left third
-of the banner. A title baked into the pixels would show twice.
+If you change the mark's geometry, change it in both sources.
+
+**The banner carries the name.** The first banners had no type, on the
+assumption that the directory prints the plugin name over the banner.
+It doesn't: the current layout shows a bare banner with the name
+underneath (checked 2026-12-09), so the banner now says TUCKAWAY and what
+the plugin does. Keep the type large; the banner is scaled down heavily
+on phones.
 
 **One judgment call on the icon.** WordPress.org doesn't support a
 separate icon for dark mode, only one file, so a choice had to be made
