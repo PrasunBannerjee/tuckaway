@@ -16,13 +16,13 @@ Type `[readmore]` where you want your content to stop. That's the entire plugin.
 
 Everything before the marker stays visible. Everything after it collapses behind a "Read More" link, and expands smoothly in place when clicked, with a "Read Less" link appearing at the *end* of the revealed text, right where the reader's eyes already are.
 
-There is no settings screen. That's not a missing feature — it's the point. A settings screen is a promise that something might go wrong without it, and one more surface that has to keep working across every WordPress version forever. This plugin does one job, the same way for everyone: install it, activate it, type a shortcode. No options to learn, no options to migrate when you update, nothing to configure wrong.
+There is no settings screen. That's not a missing feature. It's the point. A settings screen is a promise that something might go wrong without it, and one more surface that has to keep working across every WordPress version forever. This plugin does one job, the same way for everyone: install it, activate it, type a shortcode. No options to learn, no options to migrate when you update, nothing to configure wrong.
 
-This is built for the site owner who wants things to simply work — not for anyone looking to spend an afternoon in a settings panel. If that's you, there's genuinely nothing more to learn than what's already on this page.
+This is built for the site owner who wants things to simply work, not for anyone looking to spend an afternoon in a settings panel. If that's you, there's genuinely nothing more to learn than what's already on this page.
 
 = What "lightweight" actually means here =
 
-No database writes. No admin page. No external requests. The CSS and JS load only on pages that actually use the plugin, so every other page carries nothing extra. No JavaScript library, no build step, no dependencies of any kind. The plugin does not create an options row, a database table, a cron event, or a single byte of stored data — activating it is the entire installation, and deactivating it leaves nothing behind.
+No database writes. No admin page. No external requests. The CSS and JS load only on pages that actually use the plugin, so every other page carries nothing extra. No JavaScript library, no build step, no dependencies of any kind. The plugin does not create an options row, a database table, a cron event, or a single byte of stored data. Activating it is the entire installation, and deactivating it leaves nothing behind.
 
 = Why it does not break your layout =
 
@@ -47,7 +47,7 @@ Elementor is a trademark of Elementor Ltd. This plugin is an independent project
 
 = For developers =
 
-The one thing worth changing — the link wording — lives in a filter rather than a screen, so it survives updates instead of being wiped by them:
+The one thing worth changing, the link wording, lives in a filter rather than a screen, so it survives updates instead of being wiped by them:
 
 `add_filter( 'tuckaway_labels', function ( $labels ) {
 	$labels['more'] = 'Show More';
@@ -65,7 +65,7 @@ Development happens in the open at [github.com/PrasunBannerjee/tuckaway](https:/
 2. Search for **Tuckaway**, then click **Install Now** and **Activate**.
 3. Type `[readmore]` on its own line anywhere in your content, at the point you want the split.
 
-That's it. There's no step 4 — no settings page opens, because none exists.
+That's it. There's no step 4. No settings page opens, because none exists: it was left out deliberately, so you never have to work through multiple settings and configurations.
 
 To install manually instead, upload the `tuckaway-simple-readmore-content-reveal` folder to `/wp-content/plugins/`, then activate it from the **Plugins** screen.
 
@@ -77,7 +77,7 @@ Type `[readmore]` on its own line, at the point where you want content to start 
 
 = Where's the settings page? =
 
-There isn't one. The plugin has exactly one behavior, so there's nothing to choose between. The handful of things that are genuinely worth adjusting — wording, animation speed, link color — are covered below, and each takes one filter or one CSS rule rather than a screen full of options.
+There isn't one. The plugin has exactly one behavior, so there's nothing to choose between. The handful of things that are genuinely worth adjusting (wording, animation speed, link color) are covered below, and each takes one filter or one CSS rule rather than a screen full of options.
 
 = Nothing happens, and `[readmore]` shows up literally on the page =
 
